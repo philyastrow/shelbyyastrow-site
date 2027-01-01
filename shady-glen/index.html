@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Life at Shady Glen · Shelby Yastrow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1f4430;--deep:#173424;--gold:#e9b632;--ink:#1d1d1b;--soft:#5b5b55;--card:#fff;--bg:#f6f1e6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Libre Caslon Text",Georgia,serif}
+header{background:linear-gradient(180deg,var(--green),var(--deep));color:#fff;padding:56px 20px 44px;text-align:center}
+h1{font:400 clamp(34px,6vw,54px)/1.1 "Libre Caslon Display",Georgia,serif;margin:0 0 8px}
+header p{margin:0 auto;max-width:620px;color:#e8e2cf}.by{color:var(--gold);font:600 15px/1 "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px!important}
+main{max-width:1060px;margin:0 auto;padding:36px 20px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.chap{background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.chap img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.chap div{padding:14px 16px 18px}
+.label{font:600 13px/1 "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.chap h3{margin:6px 0 12px;font-size:21px}.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font:600 15px/1 "Source Sans 3",sans-serif;padding:11px 16px;border-radius:999px}
+footer{text-align:center;color:var(--soft);font:15px/1.4 "Source Sans 3",sans-serif;padding:0 20px 40px}
+</style></head><body>
+<header><p class="by">by Shelby Yastrow</p><h1>Life at Shady Glen</h1>
+<p>A comic spoof of life in a retirement community, where nothing goes quite as planned. Each chapter is told as a full-cast stick-figure episode.</p></header>
+<main><div class="grid" id="g"></div></main>
+<footer>© Shelby Yastrow. Shared with the author’s permission and enthusiasm.</footer>
+<script>
+const CH=[['1','Have it your way','https://youtu.be/3tuBdcVUxNU'],['7','A lame alibi','https://youtu.be/dSw5foZan4E'],['9','Up in arms','https://youtu.be/TPXj8RZFOEs'],['18','The outing','https://youtu.be/qCMmOjZ6gSk'],['22','The morning bust','https://youtu.be/6N0ptKdxxkw'],['33','Exposed!','https://youtu.be/XpnIR98okIE'],['39','It’s all in the know-how','https://youtu.be/ex_KZ0FBVBs']];
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.getElementById('g').innerHTML=CH.map(([n,t,u])=>`<article class="chap"><img src="img/ch${n}.jpg" alt="Title card for chapter ${n}, ${esc(t)}" loading="lazy"><div><div class="label">Chapter ${n}</div><h3>${esc(t)}</h3><a class="btn" href="${u}" target="_blank" rel="noopener">Watch the episode</a></div></article>`).join('');
+</script></body></html>
